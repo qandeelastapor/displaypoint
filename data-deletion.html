@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Account &amp; Data Deletion — SpeedyAd</title>
+  <style>
+    :root{
+      --primary:#2f6df0; --primary-d:#1C56D7;
+      --ink:#0f172a; --body:#374151; --muted:#6b7280;
+      --bg:#eef2f9; --card:#ffffff; --line:#e5e7eb; --soft:#f1f5fd;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0}
+    body{
+      font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+      background:var(--bg); color:var(--body); line-height:1.6;
+      -webkit-font-smoothing:antialiased;
+    }
+    .wrap{max-width:760px;margin:0 auto;padding:24px 18px 64px}
+    .hero{
+      background:linear-gradient(135deg,var(--primary-d),var(--primary));
+      color:#fff;border-radius:20px;padding:30px 26px;margin-bottom:22px;
+      box-shadow:0 14px 40px rgba(28,86,215,.28);
+    }
+    .brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px;letter-spacing:.3px;opacity:.95}
+    .brand svg{width:26px;height:26px;flex:none}
+    .hero h1{margin:16px 0 6px;font-size:26px;line-height:1.25}
+    .hero p{margin:0;opacity:.92;font-size:14px}
+    .card{
+      background:var(--card);border:1px solid var(--line);border-radius:18px;
+      padding:24px 24px;margin-bottom:18px;box-shadow:0 6px 22px rgba(15,23,42,.05);
+    }
+    h2{color:var(--ink);font-size:18px;margin:0 0 12px;display:flex;align-items:center;gap:10px}
+    h2 .dot{width:8px;height:8px;border-radius:50%;background:var(--primary);flex:none}
+    h3{color:var(--ink);font-size:15px;margin:18px 0 6px}
+    p{margin:0 0 12px}
+    ul{margin:0 0 12px;padding-left:20px}
+    li{margin:6px 0}
+    .steps{counter-reset:step;list-style:none;padding:0;margin:0}
+    .steps li{position:relative;padding:12px 12px 12px 52px;background:var(--soft);border-radius:12px;margin:10px 0}
+    .steps li::before{
+      counter-increment:step;content:counter(step);
+      position:absolute;left:12px;top:12px;width:28px;height:28px;border-radius:50%;
+      background:var(--primary);color:#fff;font-weight:700;font-size:14px;
+      display:flex;align-items:center;justify-content:center;
+    }
+    .pill{display:inline-block;background:var(--soft);color:var(--primary-d);border-radius:999px;
+      padding:3px 12px;font-size:13px;font-weight:600;margin:2px 6px 2px 0}
+    a{color:var(--primary-d);font-weight:600;text-decoration:none}
+    a:hover{text-decoration:underline}
+    .mail{
+      display:inline-flex;align-items:center;gap:8px;background:linear-gradient(135deg,var(--primary-d),var(--primary));
+      color:#fff;padding:12px 18px;border-radius:12px;font-weight:600;margin-top:4px;
+    }
+    table{width:100%;border-collapse:collapse;margin:6px 0 4px;font-size:14px}
+    th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+    th{color:var(--ink);font-weight:700;background:var(--soft)}
+    .note{font-size:13px;color:var(--muted)}
+    .foot{text-align:center;color:var(--muted);font-size:13px;margin-top:26px}
+    .foot a{color:var(--muted)}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="hero">
+      <div class="brand">
+        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="2.5" y="3.5" width="19" height="13" rx="2.4" fill="#fff" opacity=".18" stroke="#fff" stroke-width="1.6"/>
+          <path d="M8 20h8M12 16.5V20" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/>
+          <path d="M6.5 12.5l3-3 2.5 2.5 2-2 3.5 3.5" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        SpeedyAd
+      </div>
+      <h1>Account &amp; Data Deletion</h1>
+      <p>How to request deletion of your SpeedyAd account and the data associated with it.</p>
+    </div>
+
+    <div class="card">
+      <h2><span class="dot"></span>Delete from inside the app</h2>
+      <p>The fastest way to remove your account and data is directly in the SpeedyAd app:</p>
+      <ol class="steps">
+        <li>Open <strong>SpeedyAd</strong> and sign in to your account.</li>
+        <li>Go to <strong>Profile</strong> (bottom navigation).</li>
+        <li>Tap <strong>Settings → Delete account</strong>.</li>
+        <li>Confirm the request. Your account is scheduled for deletion immediately.</li>
+      </ol>
+      <p class="note">If you signed in with Google or Apple, deleting your account here also revokes SpeedyAd's access to that sign-in.</p>
+    </div>
+
+    <div class="card">
+      <h2><span class="dot"></span>Request by email</h2>
+      <p>Prefer not to use the app, or already removed it? Send us a deletion request and we'll process it for you:</p>
+      <p><a class="mail" href="mailto:support@speedyad.com?subject=Account%20%26%20Data%20Deletion%20Request">✉ support@speedyad.com</a></p>
+      <p class="note" style="margin-top:14px">
+        Email us from the address on your account and include the subject
+        <strong>“Account &amp; Data Deletion Request”</strong>. We may ask one
+        verification question to confirm you own the account. Requests are
+        completed within <strong>30 days</strong>.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2><span class="dot"></span>What gets deleted</h2>
+      <p>When your request is processed, we permanently delete:</p>
+      <ul>
+        <li>Your profile (name, email, phone number, profile photo)</li>
+        <li>Your campaigns, uploaded ad creatives, and booking history</li>
+        <li>Saved locations, display-point selections, and preferences</li>
+        <li>Device and push-notification tokens linked to your account</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2><span class="dot"></span>What we may keep</h2>
+      <p>Some records are retained only where the law requires it, then deleted:</p>
+      <table>
+        <tr><th>Data</th><th>Why it's kept</th><th>Retention</th></tr>
+        <tr><td>Payment &amp; invoice records</td><td>Tax, accounting and anti-fraud obligations</td><td>Up to 7 years</td></tr>
+        <tr><td>Anonymized, aggregated analytics</td><td>Cannot identify you individually</td><td>Indefinite</td></tr>
+        <tr><td>Records of your deletion request</td><td>Proof the request was honored</td><td>As required by law</td></tr>
+      </table>
+      <p class="note">Retained records are never used to re-create your account or for marketing.</p>
+    </div>
+
+    <div class="card">
+      <h2><span class="dot"></span>Questions</h2>
+      <p>For anything about your data or this process, contact
+        <a href="mailto:support@speedyad.com">support@speedyad.com</a>.
+        See also our <a href="terms-of-service.html">Terms of Service</a>.</p>
+    </div>
+
+    <div class="foot">
+      <p>Last updated: June 23, 2026 · SpeedyAd</p>
+    </div>
+  </div>
+</body>
+</html>
